@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio cá nhân</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" aria-label="Thanh điều hướng chính">
+        <div class="brand">Dang Nguyen Giap • Portfolio</div>
+        <div class="right">
+            <a href="#welcome-section">Giới thiệu</a>
+            <a href="#projects">Dự án</a>
+            <a href="#contact">Liên hệ</a>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: WELCOME -->
+    <section id="welcome-section" class="panel center">
+        <div class="container text-center">
+            <h1>Hi I am Dang Nguyen Giap</h1>
+            <p class="lead">Tôi là sinh viên năm 4 khoa Kỹ thuật máy tính, tôi có niềm đam mê với lập trình và đây là
+                trang web đơn giản của tôi để giới thiệu bản thân và các dự án của mình.</p>
+            <!-- nút nội trang (profile-link đã chuyển xuống Contact theo yêu cầu) -->
+            <div class="cta-row">
+                <a class="btn secondary" href="#projects">Xem dự án</a>
+                <a class="btn secondary" href="#contact">Liên hệ mình</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAVY DIVIDER -->
+    <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,64 C240,0 480,128 720,64 C960,0 1200,96 1440,48 L1440,120 L0,120 Z"></path>
+        </svg>
+    </div>
+
+    <!-- SECTION 2: PROJECTS -->
+    <section id="projects" class="panel center">
+        <div class="container">
+            <h2 class="text-center">Dự án cá nhân</h2>
+
+            <div class="grid projects-grid">
+                <!-- Project 1 -->
+                <a class="project-tile" href="https://example.com/project-1" target="_blank" rel="noopener noreferrer">
+                    <figure class="thumb">
+                        <img src="https://picsum.photos/seed/weather/640/400" alt="Ảnh dự án Weather Lite">
+                    </figure>
+                    <div class="tile-body">
+                        <h3>Weather Lite</h3>
+                        <p>Ứng dụng xem thời tiết gọn nhẹ, tối ưu cho mobile.</p>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a class="project-tile" href="https://example.com/project-2" target="_blank" rel="noopener noreferrer">
+                    <figure class="thumb">
+                        <img src="https://picsum.photos/seed/noteflow/640/400" alt="Ảnh dự án NoteFlow">
+                    </figure>
+                    <div class="tile-body">
+                        <h3>NoteFlow</h3>
+                        <p>Ghi chú Markdown, xuất PDF trực tiếp trên trình duyệt.</p>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a class="project-tile" href="https://example.com/project-3" target="_blank" rel="noopener noreferrer">
+                    <figure class="thumb">
+                        <img src="https://picsum.photos/seed/tasktrack/640/400" alt="Ảnh dự án TaskTrack">
+                    </figure>
+                    <div class="tile-body">
+                        <h3>TaskTrack</h3>
+                        <p>Quản lý công việc cá nhân theo phương pháp Kanban.</p>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a class="project-tile" href="https://example.com/project-4" target="_blank" rel="noopener noreferrer">
+                    <figure class="thumb">
+                        <img src="https://picsum.photos/seed/portfolio/640/400" alt="Ảnh dự án Portfolio">
+                    </figure>
+                    <div class="tile-body">
+                        <h3>Portfolio Template</h3>
+                        <p>Mẫu portfolio tối giản, responsive, hiệu năng tốt.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAVY DIVIDER (FLIPPED) -->
+    <div class="wave-divider flip" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,64 C240,0 480,128 720,64 C960,0 1200,96 1440,48 L1440,120 L0,120 Z"></path>
+        </svg>
+    </div>
+
+    <!-- SECTION 3: CONTACT -->
+    <section id="contact" class="panel center">
+        <div class="container text-center">
+            <h2>Liên hệ</h2>
+            <p>Nếu bạn muốn cộng tác, hãy chọn một kênh bên dưới:</p>
+
+            <!-- Hàng icon + text như ảnh mẫu. 
+           Lưu ý: GitHub ở đây mang id="profile-link" + target="_blank" để đạt yêu cầu 9 & 10 -->
+            <div class="icon-links">
+                <a class="icon-link" href="https://facebook.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook">
+                    <!-- icon fb -->
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path
+                            d="M22 12a10 10 0 1 0-11.57 9.87v-6.98H7.9V12h2.53V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.98A10 10 0 0 0 22 12z"
+                            fill="currentColor" />
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+
+                <a id="profile-link" class="icon-link" href="https://github.com/" target="_blank"
+                    rel="noopener noreferrer" aria-label="GitHub">
+                    <!-- icon github -->
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path
+                            d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.57 0-.28-.01-1.02-.02-2-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.35-1.77-1.35-1.77-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.26 1.86 1.26 1.08 1.85 2.84 1.32 3.53 1.01.11-.78.42-1.32.76-1.62-2.66-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.31-.54-1.57.12-3.27 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6.01 0c2.3-1.55 3.31-1.23 3.31-1.23.66 1.7.25 2.96.12 3.27.77.84 1.24 1.9 1.24 3.22 0 4.61-2.81 5.61-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.88-.01 3.27 0 .31.21.68.83.56A12 12 0 0 0 12 .5z"
+                            fill="currentColor" />
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+
+                <a class="icon-link" href="https://twitter.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Twitter">
+                    <!-- icon twitter (x) -->
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path
+                            d="M18.244 2H21l-8.03 9.19L22 22h-7.8l-6.09-7.07L2.9 22H2l8.58-9.83L2 2h7.8l5.64 6.54L18.244 2Z"
+                            fill="currentColor" />
+                    </svg>
+                    <span>Twitter</span>
+                </a>
+
+                <a class="icon-link" href="mailto:tuyentrang04122022@gmail.com" aria-label="Send a mail">
+                    <!-- icon mail -->
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path
+                            d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                            fill="currentColor" />
+                    </svg>
+                    <span>Send a mail</span>
+                </a>
+
+                <a class="icon-link" href="tel:+84123456789" aria-label="Call me">
+                    <!-- icon phone -->
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path
+                            d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.03-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C11.85 21 3 12.15 3 1a1 1 0 0 1 1-1h3.47a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.24 1.03L6.6 10.8z"
+                            fill="currentColor" />
+                    </svg>
+                    <span>Call me</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><strong>*</strong> This is my portfolio website. This project was created for learning purposes.</p>
+            <p>© Created by Dang Nguyen Giap
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" class="fcc-icon">
+                    <path
+                        d="M6.7 4.8c1.1 1.6 1.7 3.4 1.7 5.2s-.6 3.6-1.7 5.2M17.3 4.8c-1.1 1.6-1.7 3.4-1.7 5.2s.6 3.6 1.7 5.2M12 8.2c1.6 0 2.9 1.3 2.9 2.9S13.6 14 12 14s-2.9-1.3-2.9-2.9S10.4 8.2 12 8.2z"
+                        fill="currentColor" />
+                </svg>
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
